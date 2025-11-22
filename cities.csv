@@ -1,0 +1,13 @@
+city,country,tourist_rating,hotel_price_usd,safety_index,pm25,transit_score,green_space_pct,ref_year,source
+Seoul,South Korea,4.6,110,75.3,17.5,90,41,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Seoul Open Data"
+Tokyo,Japan,4.7,150,75.1,13.0,93,45,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Tokyo Metropolitan Gov"
+Osaka,Japan,4.6,130,73.0,14.0,88,35,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Osaka City"
+Singapore,Singapore,4.7,170,82.0,12.0,95,47,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Singapore Gov"
+Taipei,Taiwan,4.5,100,78.0,16.0,87,40,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Taipei City Gov"
+Hong Kong,Hong Kong,4.4,160,77.0,20.0,94,38,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Hong Kong Gov"
+Bangkok,Thailand,4.6,80,47.0,30.0,80,30,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Bangkok Gov"
+Paris,France,4.7,200,42.0,12.0,88,32,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Paris Open Data"
+London,United Kingdom,4.6,210,44.5,11.0,86,33,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; London Gov"
+Barcelona,Spain,4.7,160,50.0,13.0,84,28,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Barcelona City"
+New York,USA,4.5,230,49.0,10.0,85,27,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; NYC Gov"
+Sydney,Australia,4.6,180,58.0,8.0,89,46,2024,"TripAdvisor; Numbeo; IQAir; Hotels.com; Sydney Gov"
