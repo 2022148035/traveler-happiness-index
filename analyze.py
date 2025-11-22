@@ -4,20 +4,13 @@ import matplotlib.pyplot as plt
 from sklearn.preprocessing import MinMaxScaler
 import os
 
-# -----------------------------
 # 1. Load data
-# -----------------------------
-
 def load_data(csv_path: str) -> pd.DataFrame:
     """Load city-level data from CSV."""
     df = pd.read_csv(csv_path)
     return df
 
-
-# -----------------------------
 # 2. Preprocessing & scaling
-# -----------------------------
-
 def preprocess_data(df: pd.DataFrame) -> pd.DataFrame:
     """
     Normalize numeric variables and create
@@ -54,10 +47,7 @@ def preprocess_data(df: pd.DataFrame) -> pd.DataFrame:
     return df_scaled
 
 
-# -----------------------------
 # 3. THI (Traveler Happiness Index)
-# -----------------------------
-
 def compute_thi(df_scaled: pd.DataFrame) -> pd.DataFrame:
     """
     Compute Traveler Happiness Index (THI) as a
@@ -87,10 +77,7 @@ def compute_thi(df_scaled: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-# -----------------------------
 # 4. Correlation analysis
-# -----------------------------
-
 def show_correlation(df: pd.DataFrame, out_dir: str):
     """
     Plot correlation matrix of main variables.
@@ -122,10 +109,7 @@ def show_correlation(df: pd.DataFrame, out_dir: str):
     print(f"[INFO] Correlation matrix saved to {out_path}")
 
 
-# -----------------------------
 # 5. Ranking & bar chart
-# -----------------------------
-
 def plot_thi_ranking(df: pd.DataFrame, out_dir: str):
     """
     Plot THI ranking of cities.
@@ -146,10 +130,7 @@ def plot_thi_ranking(df: pd.DataFrame, out_dir: str):
     print(f"[INFO] THI ranking plot saved to {out_path}")
 
 
-# -----------------------------
 # 6. Simple regression (optional)
-# -----------------------------
-
 def simple_regression(df: pd.DataFrame):
     """
     Very simple regression:
@@ -169,11 +150,7 @@ def simple_regression(df: pd.DataFrame):
     print(f"[INFO] Coefficients: tourist_rating={model.coef_[0]:.3f}, safety_index={model.coef_[1]:.3f}")
     print(f"[INFO] Intercept: {model.intercept_:.3f}")
 
-
-# -----------------------------
 # 7. Main
-# -----------------------------
-
 def main():
     csv_path = "cities.csv"
     out_dir = "figs"
